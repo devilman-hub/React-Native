@@ -1,0 +1,139 @@
+
+Bank of Montreal - Canadá.
+
+
+
+Actividad #1: Identificar los siguientes puntos de la empresa.
+
+
+
+Tipo de Organización: Empresa pública multinacional de servicios financieros y banca de inversión. 
+
+
+- Servicios: Banca personal y comercial, gestión de patrimonios, mercados globales y banca de inversión.
+
+
+Estructura Operativa: Se divide en tres grupos: Banca Personal y Comercial, Gestión de Patrimonios y Mercados Capitales.
+
+
+Problemas Iniciales: Procesos reactivos y poco sistemáticos; sin planificación, ni control de cambios, generando retrasos y costos adicionales.
+
+
+- Estimaciones imprecisas; falta de una base histórica de datos, por lo que las estimaciones de tiempo y costo eran poco fiables.
+
+- Falta de documentación formal; existían algunos procedimientos pero incompletos, difíciles de encontrar o inconsistentes (varios formatos de documento, sin control de versiones).
+
+- Deficiente control de calidad; La cultura interna no las respalda (el equipo las evitaba por temor a evaluación individual).
+
+- Escasa medición; se recolectaba muy poca información del proceso de desarrollo; no había análisis sistemático de métricas de calidad o desempeño. 
+
+
+La Organización con Procesos Inmaduros era de 1.
+
+
+Niveles Alcanzados: 1.
+
+
+
+Actividad #2: Diseñar una propuesta de mejora para llevar el Proyecto desde el Nivel 1 hasta el Nivel 3 (Mínimo).
+
+
+Nivel 2: Gestión de proyectos (Managed).
+
+
+Objetivo: Establecer control básico sobre proyectos y procesos.
+
+- Definir y documentar procesos de planificación, seguimiento y control.
+- Crear cronogramas, presupuestos y planes de gestión de riesgos.
+- Implementar control de cambios y gestión de requisitos.
+
+
+Roles
+
+
+- Project Manager: responsable de planificación y seguimiento.
+- Equipo de desarrollo: ejecuta tareas según planificación.
+- SQA (Software Quality Assurance): verifica cumplimiento de procesos.
+
+
+Documentos
+
+- Plan de proyecto.
+- Registro de riesgos.
+- Registro de cambios.
+- Documento de requisitos.
+
+
+Revisiones
+
+
+- Revisión de planificación.
+- Revisión de requisitos.
+- Revisión de entregables por pares.
+
+Mediciones
+
+- Variación de cronograma y presupuesto.
+- Número de cambios por proyecto.
+- Defectos detectados en revisiones.
+
+Estándares
+
+- Plantillas de planificación y requisitos.
+- Procedimientos de control de cambios.
+- Guías de revisión por pares.
+
+
+
+Nivel 3: Procesos definidos (Defined).
+
+
+Objetivo: Estandarizar procesos organizacionales y fomentar la cultura de calidad.
+
+
+Actividades clave
+
+- Crear un repositorio de procesos organizacionales.
+- Definir roles y responsabilidades por proceso.
+- Establecer políticas de calidad y mejora continua.
+- Capacitar al personal en procesos definidos.
+
+
+Roles
+
+
+- Grupo de procesos organizacionales: mantiene y mejora los procesos.
+- SQA: audita cumplimiento y promueve cultura de calidad.
+- Líderes técnicos: aplican procesos en proyectos.
+
+Documentos
+
+- Manual de procesos organizacionales.
+- Políticas de calidad.
+- Registro de capacitaciones.
+
+
+Revisiones
+
+
+- Auditorías internas de procesos.
+- Evaluaciones SCAMPI internas.
+- Revisión de cumplimiento de estándares.
+
+
+Mediciones
+
+
+- Adherencia a procesos definidos.
+- Resultados de auditorías.
+- Índice de satisfacción del equipo.
+
+
+Estándares
+
+
+- ISO 9001 (como referencia).
+- Normas internas de calidad.
+- Estándares de documentación y control de versiones.
+
+

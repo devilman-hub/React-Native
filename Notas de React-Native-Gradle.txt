@@ -1,0 +1,44 @@
+
+
+
+cd Android
+
+
+./gradlew clean
+
+
+./gradlew --stop
+
+
+Remote-Item -Recurse -Force .gradle
+
+
+import 'react-native-gesture-handler';
+
+
+npm install react-native-screens react-native-safe-area-context
+
+
+npm install react-native-gesture-handler
+
+
+# Elimina node_modules
+Remove-Item -Recurse -Force node_modules
+
+# Elimina package-lock.json
+Remove-Item package-lock.json
+
+# Reinstala todo
+npm install
+
+# Limpia Gradle
+cd android
+.\gradlew clean
+.\gradlew --stop
+
+# Elimina caché de Gradle
+Remove-Item -Recurse -Force .gradle
+cd ..
+
+# Ejecuta de nuevo
+npm run android
